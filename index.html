@@ -13,11 +13,17 @@
 </head>
 
 <body>
-    <ul app-name="list1"></ul>   
-    
-    <button app-role="add" app-target="">agregar</button>
+    <input app-role="input" placeholder="Ingrese algo"><br>
 
-    <script src="./presentar/presentar.js"></script>
+    <button app-role="add" app-target="list1">Agregar 1</button>
+    
+    <button app-role="add" app-target="list2">Agregar 2</button>
+
+    <ul app-name="list1">Lista 1</ul>   
+
+    <ul app-name="list2">Lista 2</ul>   
+
+    <script src="./scripts.js"></script>
 </body>
 
 </html>

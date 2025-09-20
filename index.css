@@ -1,5 +1,18 @@
 body{
     height: 300px;
     width: 300px;
-    background-color: red;
+    background-color: rgb(209, 209, 209);
+}
+button{
+    background-color: rgb(83, 136, 235);
+    width: 101px;
+}
+input{
+    width: 200px;
+}
+ul{
+    background-color: aqua;
+}
+li{
+    background-color: aqua;
 }
